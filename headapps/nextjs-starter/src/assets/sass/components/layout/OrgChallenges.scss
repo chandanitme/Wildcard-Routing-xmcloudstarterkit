@@ -1,0 +1,155 @@
+.org-challenges {
+  background-color: #1b1b1b;
+  color: #fff;
+  padding: 3rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.org-challenges::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: url('/arrow.svg') no-repeat right top;
+  width: 100px;
+  height: 100px;
+}
+
+.g-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.layer1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.pageTitle {
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  color: #ffc107;
+}
+
+.pageTitle2 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.swiper {
+  margin-top: 2rem;
+}
+
+.challengeCard {
+  position: relative;
+  background-color: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.challengeCard:hover {
+  transform: scale(1.03);
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.fadedbox {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  position: relative;
+  color: white;
+}
+
+.boxText {
+  margin-top: 0.5rem;
+}
+
+.boxTitle {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.bottomText {
+  text-align: center;
+  padding: 1rem;
+  font-weight: bold;
+  background: #111;
+}
+
+
+/* components/DualRowSwiper.css */
+.dual-swiper-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+.slide-card {
+  position: relative;
+  overflow: hidden;
+  height: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.slide-card:hover {
+  transform: scale(1.02);
+}
+
+.slide-front {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+
+.slide-front img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.slide-front h3 {
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.slide-hover {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  opacity: 0;
+  z-index: 2;
+  transition: opacity 0.4s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.slide-card:hover .slide-front {
+  opacity: 0;
+}
+
+.slide-card:hover .slide-hover {
+  opacity: 1;
+}
